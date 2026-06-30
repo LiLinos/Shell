@@ -2,9 +2,9 @@ name: Build
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "LiLinos-patch-1" ]
   pull_request:
-    branches: [ "main" ]
+    branches: [ "LiLinos-patch-1" ]
 
 permissions:
   contents: read
